@@ -1,4 +1,5 @@
 ## Hi there 👋
+Email: hduc2538@gmail.com
 
 <!--
 **Ducxzambo/Ducxzambo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
